@@ -2,7 +2,11 @@
 
 **Watch it once. Replay on your terms.**
 
-Ever finish a Reel, start reading the comments and hear the same audio three more times? VAL Play Once pauses short videos near the end so you can read in peace. Press Play to watch again, or scroll when you’re ready.
+**You shouldn’t have to keep a hand on the mouse just to watch a video once.**
+
+Start a Reel or a Short and step away for a moment. Before you know it, you’ve heard the same video half a dozen times.
+
+VAL Play Once automatically pauses short videos at the end, preventing them from looping. Watch again if you want, or move on when you’re ready.
 
 ## Supported desktop viewers
 
